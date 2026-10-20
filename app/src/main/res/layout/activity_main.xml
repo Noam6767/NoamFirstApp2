@@ -1,0 +1,163 @@
+<?xml version="1.0" encoding="utf-8"?>
+<ScrollView xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:tools="http://schemas.android.com/tools"
+    android:id="@+id/main"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:background="#14181F"
+    android:layoutDirection="rtl"
+    tools:context=".MainActivity">
+
+    <LinearLayout
+        android:id="@+id/llContent"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:orientation="vertical"
+        android:padding="20dp">
+
+        <TextView
+            android:id="@+id/tvTitle"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:layout_marginTop="24dp"
+            android:gravity="center"
+            android:text="גיבורת ניר עם"
+            android:textColor="#E8C26A"
+            android:textSize="30sp"
+            android:textStyle="bold" />
+
+        <TextView
+            android:id="@+id/tvSubtitle"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:layout_marginTop="6dp"
+            android:gravity="center"
+            android:text="ענבל ליברמן · 7 באוקטובר 2023"
+            android:textColor="#EDEDED"
+            android:textSize="16sp"
+            android:alpha="0.8" />
+
+        <ImageView
+            android:id="@+id/ivMemory"
+            android:layout_width="160dp"
+            android:layout_height="160dp"
+            android:layout_gravity="center_horizontal"
+            android:layout_marginTop="24dp"
+            android:layout_marginBottom="24dp"
+            android:contentDescription="נר זיכרון דולק"
+            android:scaleType="fitCenter"
+            android:src="@drawable/ic_memorial_candle" />
+
+        <LinearLayout
+            android:id="@+id/llStoryCard"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:orientation="vertical"
+            android:background="#222833"
+            android:padding="16dp">
+
+            <TextView
+                android:id="@+id/tvStoryHeader"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:gravity="start"
+                android:text="הסיפור"
+                android:textColor="#E8C26A"
+                android:textSize="20sp"
+                android:textStyle="bold" />
+
+            <TextView
+                android:id="@+id/tvStory"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:layout_marginTop="8dp"
+                android:gravity="start"
+                android:lineSpacingExtra="4dp"
+                android:text="ענבל ליברמן, בת 26, הייתה רכזת הביטחון של קיבוץ ניר עם והאישה הראשונה בתפקיד הזה במועצה האזורית שער הנגב. בבוקר שמחת תורה, תחת מטחי רקטות, היא שמעה רעשים חריגים מחוץ לקיבוץ והבינה שמשהו לא רגיל קורה. תוך דקות היא פתחה את מחסן הנשק, חימשה את חברי כיתת הכוננות ופרסה אותם בקיבוץ. בזכות ההחלטה המהירה שלה, חברי הקיבוץ ניצלו. ביום העצמאות ה־76 היא נבחרה להדליק משואה."
+                android:textColor="#EDEDED"
+                android:textSize="16sp" />
+        </LinearLayout>
+
+        <LinearLayout
+            android:id="@+id/llValues"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:layout_marginTop="16dp"
+            android:orientation="horizontal">
+
+            <TextView
+                android:id="@+id/tvValueCourage"
+                android:layout_width="0dp"
+                android:layout_height="wrap_content"
+                android:layout_weight="1"
+                android:layout_marginEnd="6dp"
+                android:background="#222833"
+                android:gravity="center"
+                android:padding="12dp"
+                android:text="אומץ"
+                android:textColor="#E8C26A"
+                android:textSize="15sp" />
+
+            <TextView
+                android:id="@+id/tvValueResponsibility"
+                android:layout_width="0dp"
+                android:layout_height="wrap_content"
+                android:layout_weight="1"
+                android:layout_marginEnd="6dp"
+                android:background="#222833"
+                android:gravity="center"
+                android:padding="12dp"
+                android:text="אחריות"
+                android:textColor="#E8C26A"
+                android:textSize="15sp" />
+
+            <TextView
+                android:id="@+id/tvValueCommunity"
+                android:layout_width="0dp"
+                android:layout_height="wrap_content"
+                android:layout_weight="1"
+                android:background="#222833"
+                android:gravity="center"
+                android:padding="12dp"
+                android:text="קהילה"
+                android:textColor="#E8C26A"
+                android:textSize="15sp" />
+        </LinearLayout>
+
+        <TextView
+            android:id="@+id/tvWhyHeader"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:layout_marginTop="24dp"
+            android:gravity="start"
+            android:text="למה בחרתי בסיפור הזה"
+            android:textColor="#E8C26A"
+            android:textSize="20sp"
+            android:textStyle="bold" />
+
+        <TextView
+            android:id="@+id/tvWhy"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:layout_marginTop="8dp"
+            android:gravity="start"
+            android:lineSpacingExtra="4dp"
+            android:text="ביום שבו הרבה דברים קרסו, ענבל לא חיכתה להוראות. היא הקשיבה לתחושה שלה, לקחה אחריות ופעלה מהר. הסיפור שלה מזכיר לי שגבורה היא לא רק בשדה הקרב, אלא גם בהחלטה לעמוד מול הפחד ולשמור על אחרים."
+            android:textColor="#EDEDED"
+            android:textSize="16sp" />
+
+        <TextView
+            android:id="@+id/tvClosing"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:layout_marginTop="32dp"
+            android:layout_marginBottom="24dp"
+            android:gravity="center"
+            android:text="״מי שמציל נפש אחת – כאילו הציל עולם ומלואו״"
+            android:textColor="#E8C26A"
+            android:textSize="18sp"
+            android:textStyle="italic"
+            android:alpha="0.9" />
+
+    </LinearLayout>
+</ScrollView>
