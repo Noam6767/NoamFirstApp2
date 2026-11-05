@@ -1,163 +1,126 @@
+
 <?xml version="1.0" encoding="utf-8"?>
-<ScrollView xmlns:android="http://schemas.android.com/apk/res/android"
-    xmlns:tools="http://schemas.android.com/tools"
-    android:id="@+id/main"
+<androidx.constraintlayout.widget.ConstraintLayout
+    xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
     android:layout_width="match_parent"
     android:layout_height="match_parent"
-    android:background="#14181F"
-    android:layoutDirection="rtl"
-    tools:context=".MainActivity">
+    android:background="#DCEBFF"
+    android:layoutDirection="rtl">
 
-    <LinearLayout
-        android:id="@+id/llContent"
-        android:layout_width="match_parent"
+
+    <TextView
+        android:id="@+id/star"
+        android:layout_width="wrap_content"
         android:layout_height="wrap_content"
-        android:orientation="vertical"
-        android:padding="20dp">
+        android:text="✡"
+        android:textSize="55sp"
+        android:textColor="#123D85"
+        app:layout_constraintTop_toTopOf="parent"
+        app:layout_constraintStart_toStartOf="parent"
+        app:layout_constraintEnd_toEndOf="parent"
+        android:layout_marginTop="35dp"/>
 
-        <TextView
-            android:id="@+id/tvTitle"
-            android:layout_width="match_parent"
-            android:layout_height="wrap_content"
-            android:layout_marginTop="24dp"
-            android:gravity="center"
-            android:text="גיבורת ניר עם"
-            android:textColor="#E8C26A"
-            android:textSize="30sp"
-            android:textStyle="bold" />
 
-        <TextView
-            android:id="@+id/tvSubtitle"
-            android:layout_width="match_parent"
-            android:layout_height="wrap_content"
-            android:layout_marginTop="6dp"
-            android:gravity="center"
-            android:text="ענבל ליברמן · 7 באוקטובר 2023"
-            android:textColor="#EDEDED"
-            android:textSize="16sp"
-            android:alpha="0.8" />
+    <TextView
+        android:id="@+id/title"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:text="להיות ישראלי"
+        android:textSize="40sp"
+        android:textStyle="bold"
+        android:textColor="#092C70"
+        android:gravity="center"
+        app:layout_constraintTop_toBottomOf="@id/star"
+        app:layout_constraintStart_toStartOf="parent"
+        app:layout_constraintEnd_toEndOf="parent"
+        android:layout_marginTop="20dp"/>
 
-        <ImageView
-            android:id="@+id/ivMemory"
-            android:layout_width="160dp"
-            android:layout_height="160dp"
-            android:layout_gravity="center_horizontal"
-            android:layout_marginTop="24dp"
-            android:layout_marginBottom="24dp"
-            android:contentDescription="נר זיכרון דולק"
-            android:scaleType="fitCenter"
-            android:src="@drawable/ic_memorial_candle" />
 
-        <LinearLayout
-            android:id="@+id/llStoryCard"
-            android:layout_width="match_parent"
-            android:layout_height="wrap_content"
-            android:orientation="vertical"
-            android:background="#222833"
-            android:padding="16dp">
+    <TextView
+        android:id="@+id/subtitle"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:text="זה הרבה יותר מסתם מדינה..."
+        android:textSize="21sp"
+        android:textColor="#123D85"
+        app:layout_constraintTop_toBottomOf="@id/title"
+        app:layout_constraintStart_toStartOf="parent"
+        app:layout_constraintEnd_toEndOf="parent"
+        android:layout_marginTop="12dp"/>
 
-            <TextView
-                android:id="@+id/tvStoryHeader"
-                android:layout_width="match_parent"
-                android:layout_height="wrap_content"
-                android:gravity="start"
-                android:text="הסיפור"
-                android:textColor="#E8C26A"
-                android:textSize="20sp"
-                android:textStyle="bold" />
 
-            <TextView
-                android:id="@+id/tvStory"
-                android:layout_width="match_parent"
-                android:layout_height="wrap_content"
-                android:layout_marginTop="8dp"
-                android:gravity="start"
-                android:lineSpacingExtra="4dp"
-                android:text="ענבל ליברמן, בת 26, הייתה רכזת הביטחון של קיבוץ ניר עם והאישה הראשונה בתפקיד הזה במועצה האזורית שער הנגב. בבוקר שמחת תורה, תחת מטחי רקטות, היא שמעה רעשים חריגים מחוץ לקיבוץ והבינה שמשהו לא רגיל קורה. תוך דקות היא פתחה את מחסן הנשק, חימשה את חברי כיתת הכוננות ופרסה אותם בקיבוץ. בזכות ההחלטה המהירה שלה, חברי הקיבוץ ניצלו. ביום העצמאות ה־76 היא נבחרה להדליק משואה."
-                android:textColor="#EDEDED"
-                android:textSize="16sp" />
-        </LinearLayout>
+    <TextView
+        android:id="@+id/card1"
+        android:layout_width="155dp"
+        android:layout_height="130dp"
+        android:text="👥\nהעם שלנו"
+        android:textSize="23sp"
+        android:textStyle="bold"
+        android:textColor="#123D85"
+        android:gravity="center"
+        android:background="#FFFFFF"
+        app:layout_constraintTop_toBottomOf="@id/subtitle"
+        app:layout_constraintStart_toStartOf="parent"
+        android:layout_marginStart="25dp"
+        android:layout_marginTop="65dp"/>
 
-        <LinearLayout
-            android:id="@+id/llValues"
-            android:layout_width="match_parent"
-            android:layout_height="wrap_content"
-            android:layout_marginTop="16dp"
-            android:orientation="horizontal">
 
-            <TextView
-                android:id="@+id/tvValueCourage"
-                android:layout_width="0dp"
-                android:layout_height="wrap_content"
-                android:layout_weight="1"
-                android:layout_marginEnd="6dp"
-                android:background="#222833"
-                android:gravity="center"
-                android:padding="12dp"
-                android:text="אומץ"
-                android:textColor="#E8C26A"
-                android:textSize="15sp" />
+    <TextView
+        android:id="@+id/card2"
+        android:layout_width="155dp"
+        android:layout_height="130dp"
+        android:text="✡\nהמדינה שלנו"
+        android:textSize="23sp"
+        android:textStyle="bold"
+        android:textColor="#123D85"
+        android:gravity="center"
+        android:background="#FFFFFF"
+        app:layout_constraintTop_toTopOf="@id/card1"
+        app:layout_constraintEnd_toEndOf="parent"
+        android:layout_marginEnd="25dp"/>
 
-            <TextView
-                android:id="@+id/tvValueResponsibility"
-                android:layout_width="0dp"
-                android:layout_height="wrap_content"
-                android:layout_weight="1"
-                android:layout_marginEnd="6dp"
-                android:background="#222833"
-                android:gravity="center"
-                android:padding="12dp"
-                android:text="אחריות"
-                android:textColor="#E8C26A"
-                android:textSize="15sp" />
 
-            <TextView
-                android:id="@+id/tvValueCommunity"
-                android:layout_width="0dp"
-                android:layout_height="wrap_content"
-                android:layout_weight="1"
-                android:background="#222833"
-                android:gravity="center"
-                android:padding="12dp"
-                android:text="קהילה"
-                android:textColor="#E8C26A"
-                android:textSize="15sp" />
-        </LinearLayout>
+    <TextView
+        android:id="@+id/card3"
+        android:layout_width="155dp"
+        android:layout_height="130dp"
+        android:text="🌳\nהתרבות שלנו"
+        android:textSize="23sp"
+        android:textStyle="bold"
+        android:textColor="#123D85"
+        android:gravity="center"
+        android:background="#FFFFFF"
+        app:layout_constraintTop_toBottomOf="@id/card1"
+        app:layout_constraintStart_toStartOf="@id/card1"
+        android:layout_marginTop="20dp"/>
 
-        <TextView
-            android:id="@+id/tvWhyHeader"
-            android:layout_width="match_parent"
-            android:layout_height="wrap_content"
-            android:layout_marginTop="24dp"
-            android:gravity="start"
-            android:text="למה בחרתי בסיפור הזה"
-            android:textColor="#E8C26A"
-            android:textSize="20sp"
-            android:textStyle="bold" />
 
-        <TextView
-            android:id="@+id/tvWhy"
-            android:layout_width="match_parent"
-            android:layout_height="wrap_content"
-            android:layout_marginTop="8dp"
-            android:gravity="start"
-            android:lineSpacingExtra="4dp"
-            android:text="ביום שבו הרבה דברים קרסו, ענבל לא חיכתה להוראות. היא הקשיבה לתחושה שלה, לקחה אחריות ופעלה מהר. הסיפור שלה מזכיר לי שגבורה היא לא רק בשדה הקרב, אלא גם בהחלטה לעמוד מול הפחד ולשמור על אחרים."
-            android:textColor="#EDEDED"
-            android:textSize="16sp" />
+    <TextView
+        android:id="@+id/card4"
+        android:layout_width="155dp"
+        android:layout_height="130dp"
+        android:text="♡\nהערכים שלנו"
+        android:textSize="23sp"
+        android:textStyle="bold"
+        android:textColor="#123D85"
+        android:gravity="center"
+        android:background="#FFFFFF"
+        app:layout_constraintTop_toTopOf="@id/card3"
+        app:layout_constraintEnd_toEndOf="@id/card2"/>
 
-        <TextView
-            android:id="@+id/tvClosing"
-            android:layout_width="match_parent"
-            android:layout_height="wrap_content"
-            android:layout_marginTop="32dp"
-            android:layout_marginBottom="24dp"
-            android:gravity="center"
-            android:text="״מי שמציל נפש אחת – כאילו הציל עולם ומלואו״"
-            android:textColor="#E8C26A"
-            android:textSize="18sp"
-            android:textStyle="italic"
-            android:alpha="0.9" />
 
-    </LinearLayout>
-</ScrollView>
+    <TextView
+        android:id="@+id/footer"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:text="יחד, תמיד ❤️"
+        android:textSize="30sp"
+        android:textStyle="bold"
+        android:textColor="#092C70"
+        app:layout_constraintBottom_toBottomOf="parent"
+        app:layout_constraintStart_toStartOf="parent"
+        app:layout_constraintEnd_toEndOf="parent"
+        android:layout_marginBottom="45dp"/>
+
+</androidx.constraintlayout.widget.ConstraintLayout>
