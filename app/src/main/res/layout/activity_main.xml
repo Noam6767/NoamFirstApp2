@@ -1,126 +1,58 @@
-
 <?xml version="1.0" encoding="utf-8"?>
-<androidx.constraintlayout.widget.ConstraintLayout
-    xmlns:android="http://schemas.android.com/apk/res/android"
+<androidx.constraintlayout.widget.ConstraintLayout xmlns:android="http://schemas.android.com/apk/res/android"
     xmlns:app="http://schemas.android.com/apk/res-auto"
+    xmlns:tools="http://schemas.android.com/tools"
+    android:id="@+id/main"
     android:layout_width="match_parent"
     android:layout_height="match_parent"
-    android:background="#DCEBFF"
+    android:background="#1C4F94"
     android:layoutDirection="rtl">
 
+    <ImageView
+        android:id="@+id/imgNoam"
+        android:layout_width="150dp"
+        android:layout_height="150dp"
+        android:layout_marginBottom="24dp"
+        android:src="@drawable/img"
+        android:scaleType="centerCrop"
+        android:contentDescription="noam picture"
+        app:layout_constraintBottom_toTopOf="@id/btnNoam"
+        app:layout_constraintEnd_toEndOf="parent"
+        app:layout_constraintStart_toStartOf="parent" />
 
-    <TextView
-        android:id="@+id/star"
+
+    <Button
+        android:id="@+id/btnNoam"
         android:layout_width="wrap_content"
         android:layout_height="wrap_content"
-        android:text="✡"
-        android:textSize="55sp"
-        android:textColor="#123D85"
-        app:layout_constraintTop_toTopOf="parent"
-        app:layout_constraintStart_toStartOf="parent"
-        app:layout_constraintEnd_toEndOf="parent"
-        android:layout_marginTop="35dp"/>
-
-
-    <TextView
-        android:id="@+id/title"
-        android:layout_width="wrap_content"
-        android:layout_height="wrap_content"
-        android:text="להיות ישראלי"
-        android:textSize="40sp"
-        android:textStyle="bold"
-        android:textColor="#092C70"
-        android:gravity="center"
-        app:layout_constraintTop_toBottomOf="@id/star"
-        app:layout_constraintStart_toStartOf="parent"
-        app:layout_constraintEnd_toEndOf="parent"
-        android:layout_marginTop="20dp"/>
-
-
-    <TextView
-        android:id="@+id/subtitle"
-        android:layout_width="wrap_content"
-        android:layout_height="wrap_content"
-        android:text="זה הרבה יותר מסתם מדינה..."
-        android:textSize="21sp"
-        android:textColor="#123D85"
-        app:layout_constraintTop_toBottomOf="@id/title"
-        app:layout_constraintStart_toStartOf="parent"
-        app:layout_constraintEnd_toEndOf="parent"
-        android:layout_marginTop="12dp"/>
-
-
-    <TextView
-        android:id="@+id/card1"
-        android:layout_width="155dp"
-        android:layout_height="130dp"
-        android:text="👥\nהעם שלנו"
-        android:textSize="23sp"
-        android:textStyle="bold"
-        android:textColor="#123D85"
-        android:gravity="center"
-        android:background="#FFFFFF"
-        app:layout_constraintTop_toBottomOf="@id/subtitle"
-        app:layout_constraintStart_toStartOf="parent"
-        android:layout_marginStart="25dp"
-        android:layout_marginTop="65dp"/>
-
-
-    <TextView
-        android:id="@+id/card2"
-        android:layout_width="155dp"
-        android:layout_height="130dp"
-        android:text="✡\nהמדינה שלנו"
-        android:textSize="23sp"
-        android:textStyle="bold"
-        android:textColor="#123D85"
-        android:gravity="center"
-        android:background="#FFFFFF"
-        app:layout_constraintTop_toTopOf="@id/card1"
-        app:layout_constraintEnd_toEndOf="parent"
-        android:layout_marginEnd="25dp"/>
-
-
-    <TextView
-        android:id="@+id/card3"
-        android:layout_width="155dp"
-        android:layout_height="130dp"
-        android:text="🌳\nהתרבות שלנו"
-        android:textSize="23sp"
-        android:textStyle="bold"
-        android:textColor="#123D85"
-        android:gravity="center"
-        android:background="#FFFFFF"
-        app:layout_constraintTop_toBottomOf="@id/card1"
-        app:layout_constraintStart_toStartOf="@id/card1"
-        android:layout_marginTop="20dp"/>
-
-
-    <TextView
-        android:id="@+id/card4"
-        android:layout_width="155dp"
-        android:layout_height="130dp"
-        android:text="♡\nהערכים שלנו"
-        android:textSize="23sp"
-        android:textStyle="bold"
-        android:textColor="#123D85"
-        android:gravity="center"
-        android:background="#FFFFFF"
-        app:layout_constraintTop_toTopOf="@id/card3"
-        app:layout_constraintEnd_toEndOf="@id/card2"/>
-
-
-    <TextView
-        android:id="@+id/footer"
-        android:layout_width="wrap_content"
-        android:layout_height="wrap_content"
-        android:text="יחד, תמיד ❤️"
-        android:textSize="30sp"
-        android:textStyle="bold"
-        android:textColor="#092C70"
+        android:text="NoamKing"
         app:layout_constraintBottom_toBottomOf="parent"
-        app:layout_constraintStart_toStartOf="parent"
         app:layout_constraintEnd_toEndOf="parent"
-        android:layout_marginBottom="45dp"/>
+        app:layout_constraintStart_toStartOf="parent"
+        app:layout_constraintTop_toTopOf="parent" />
 
+    <androidx.appcompat.widget.SwitchCompat
+        android:id="@+id/switch1"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:layout_marginTop="24dp"
+        android:checked="true"
+        android:text="noam"
+        android:textColor="#FFFFFF"
+        app:layout_constraintTop_toBottomOf="@id/btnNoam"
+        app:layout_constraintEnd_toEndOf="parent"
+        app:layout_constraintStart_toStartOf="parent" />
+
+    <SeekBar
+        android:id="@+id/seekBar"
+        android:layout_width="0dp"
+        android:layout_height="wrap_content"
+        android:layout_marginTop="24dp"
+        android:layout_marginStart="32dp"
+        android:layout_marginEnd="32dp"
+        android:max="100"
+        android:progress="100"
+        app:layout_constraintTop_toBottomOf="@id/switch1"
+        app:layout_constraintStart_toStartOf="parent"
+        app:layout_constraintEnd_toEndOf="parent" />
 </androidx.constraintlayout.widget.ConstraintLayout>
