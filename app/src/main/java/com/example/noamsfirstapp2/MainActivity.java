@@ -1,32 +1,39 @@
 package com.example.noamsfirstapp2;
 
+import android.annotation.SuppressLint;
 import android.os.Bundle;
+import android.util.Log;
 import android.view.View;
+import android.view.View.OnClickListener;
 import android.widget.Button;
 import android.widget.CompoundButton;
 import android.widget.ImageView;
 import android.widget.SeekBar;
+import android.widget.Switch;
+import android.widget.TextView;
 import android.widget.Toast;
 
 import androidx.activity.EdgeToEdge;
 import androidx.annotation.NonNull;
 import androidx.appcompat.app.AppCompatActivity;
-import androidx.appcompat.widget.SwitchCompat;
 import androidx.core.graphics.Insets;
 import androidx.core.view.ViewCompat;
 import androidx.core.view.WindowInsetsCompat;
 
+
 public class MainActivity extends AppCompatActivity
-        implements View.OnClickListener,
+        implements OnClickListener,
         CompoundButton.OnCheckedChangeListener,
         SeekBar.OnSeekBarChangeListener {
 
-    private Button btnNoam;
-    private SwitchCompat switch1;
+    Switch switch1;
     private ImageView imgNoam;
-    private ImageView imgNoam2;
-    private SeekBar seekBar;
 
+    TextView tvUserName;
+    Button btnSendMessage;
+    Button btnFollow;
+
+    @SuppressLint("MissingInflatedId")
     @Override
     protected void onCreate(Bundle savedInstanceState) {
         super.onCreate(savedInstanceState);
@@ -38,36 +45,45 @@ public class MainActivity extends AppCompatActivity
             return insets;
         });
 
-        btnNoam = findViewById(R.id.btnNoam);
+        Button btnNoam = findViewById(R.id.btnNoam);
         btnNoam.setOnClickListener(this);
 
 
         switch1 = findViewById(R.id.switch1);
         switch1.setOnCheckedChangeListener(this);
 
-        seekBar = findViewById(R.id.seekBar);
+        SeekBar seekBar = findViewById(R.id.seekBar);
         seekBar.setOnSeekBarChangeListener(this);
 
-        // תיקון הבאג: מסנכרנים את התמונות למיקום הפס כבר בעליית האפליקציה
-        updateImages(seekBar.getProgress());
+        tvUserName = findViewById(R.id.tvUserName);
+        btnSendMessage = findViewById(R.id.btnSendMessage);
+        btnFollow = findViewById(R.id.btnFollow);
+
+
+        btnSendMessage.setOnClickListener(this);
+        btnFollow.setOnClickListener(this);
+
+        imgNoam = findViewById(R.id.imgNoam);
     }
 
-    // progress 0 = רק img2 נראית, progress מקסימלי = רק img נראית
-    private void updateImages(int progress) {
-        float alpha = progress / (float) seekBar.getMax();
-        imgNoam.setAlpha(alpha);
-        imgNoam2.setAlpha(1f - alpha);
-    }
 
     @Override
     public void onClick(View v) {
-        int id = v.getId();
-        if (id == R.id.btnNoam) {
-            Toast.makeText(MainActivity.this, "NoamKing", Toast.LENGTH_SHORT).show();
+
+        if (R.id.btnFollow == v.getId()) {
+            Toast.makeText(this, R.string.opening_chat, Toast.LENGTH_SHORT).show();
         }
+
+        if (R.id.btnSendMessage == v.getId()) {
+            Toast.makeText(this, R.string.started_following, Toast.LENGTH_SHORT).show();
+            btnSendMessage.setText(R.string.following);
+            Log.d("RINAT",btnFollow.getText().toString());
+
+        }
+
+
     }
 
-    @Override
     public void onCheckedChanged(@NonNull CompoundButton buttonView, boolean b) {
         if (b) {
             imgNoam.setVisibility(View.VISIBLE);
@@ -79,15 +95,17 @@ public class MainActivity extends AppCompatActivity
     }
 
     @Override
-    public void onProgressChanged(SeekBar seekBar, int progress, boolean fromUser) {
-        updateImages(progress);
+    public void onProgressChanged(SeekBar seekBar, int i, boolean b) {
+
     }
 
     @Override
     public void onStartTrackingTouch(SeekBar seekBar) {
+
     }
 
     @Override
     public void onStopTrackingTouch(SeekBar seekBar) {
+
     }
 }
