@@ -24,7 +24,7 @@ public class MainActivity2 extends AppCompatActivity {
             return insets;
         });
 
-        back = findViewById(R.id.button);
+        back = findViewById(R.id.btnBack);
 
         back.setOnClickListener(new View.OnClickListener() {
             @Override

@@ -61,6 +61,8 @@ public class MainActivity extends AppCompatActivity {
         btnPlus.setEnabled(true);
         btnMinus.setEnabled(true);
         btnCheck.setEnabled(true);
+        btnPlus10.setEnabled(true);
+        btnMinus10.setEnabled(true);
     }
 
     private void initViews() {
@@ -139,10 +141,10 @@ public class MainActivity extends AppCompatActivity {
                 String currentNumber = tvNumber.getText().toString();
                 int currentIntNumber = Integer.parseInt(currentNumber);
                 if (currentIntNumber < randomNumber && counter <= 10) {
-                    if (currentIntNumber <= randomNumber + 5) {
+                    if (Math.abs(currentIntNumber-randomNumber) <= 5) {
                         tvMessage.setText("המספר קטן מדי!" + "רותח");
                     }
-                    if (currentIntNumber <= randomNumber + 10) {
+                    if (currentIntNumber <= (randomNumber + 10)) {
                         tvMessage.setText("המספר קטן מדי!" + "חם");
                     }
                     if (currentIntNumber <= randomNumber + 20) {
@@ -197,7 +199,7 @@ public class MainActivity extends AppCompatActivity {
         Page1.setOnClickListener(new View.OnClickListener() {
             @Override
             public void onClick(View view) {
-                Intent intent = new Intent(MainActivity.this, MainActivity2.class);
+                Intent intent = new Intent(MainActivity.this, MainActivity3.class);
                 startActivity(intent);
             }
         });
@@ -205,7 +207,7 @@ public class MainActivity extends AppCompatActivity {
         Page2.setOnClickListener(new View.OnClickListener() {
             @Override
             public void onClick(View view) {
-                Intent intent = new Intent(MainActivity.this, MainActivity3.class);
+                Intent intent = new Intent(MainActivity.this, MainActivity2.class);
                 startActivity(intent);
             }
         });
